@@ -1,9 +1,17 @@
 # Installation
 
+## Windows
+
+*Melbourne* is built for Windows on a 64-bit Windows 10 install and in theory should work with other 64-bit Windows installations. Unfortunately, as I do not have a 32-bit computer, I am unable to provide a version of the program for 32-bit Windows installations.
+
+* To install *Melbourne* on Windows, navigate to the [releases page](https://github.com/Iune/melbourne/releases) and download the `.exe` file for the latest release of the program. 
+* Once the `.exe` file has downloaded on your computer, double-click on the downloaded file and follow the instructions in the installer to complete the installation process.
+* *Melbourne* should appear in the Start Menu once the installation process has completed. 
+
 ## macOS
 
 * To install *Melbourne* on macOS, navigate to the [releases page](https://github.com/Iune/melbourne/releases) and download the `.dmg` file labeled for macOS for the latest release of the program. 
-* Once the `.dmg` file has downloaded on your computer, double click on the downloaded file. The window that opens should appear as below. 
+* Once the `.dmg` file has downloaded on your computer, double-click on the downloaded file. The window that opens should appear as below. 
 
 ![Screenshot of the window opened when double-clicking on the .dmg file](https://github.com/iune/melbourne/blob/pyqt/images/mac_dmg_window.png)
 
