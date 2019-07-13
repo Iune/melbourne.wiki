@@ -12,7 +12,7 @@ The first row in the file is known as the *header row*, and contains the column 
 * The second column is used to put information about who the entry comes from. Usually, this is the user who sent the entry, or the country who sent the entry (if you are generating scoreboards for a contest with countries instead of users).
 * The third column is used to put information about the flag you wish to use for the entry. If you don’t want to use flags for the scoreboards, you can leave this column blank, but it still must be present.
   * To use flags of countries of the world, you want to put the string: `World/XX.png` where `XX` is replaced with the country’s two letter ISO code in lowercase. For example, `World/ee.png` for Estonia.
-    - For more information about using other flags in the scoreboards, see Section 5: Adding/Modifying Flags.
+    - To see the list of available flags, as well as how to add custom flags for use in the scoreboards, see Customization.
 * The fourth column is used to put information about the entry artist.
 * The fifth column is used to put information about the entry song title.
 * The sixth column is used as another “helper” column which is not actually read by Melbourne. This column is used to store the total number of points the entry received, and like the first column can be left blank.
