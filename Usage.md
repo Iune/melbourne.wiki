@@ -20,6 +20,6 @@ The first row in the file is known as the *header row*, and contains the column 
   - When filling out the voter columns, if you wish to disqualify an entry (ex: if a voter failed to vote), simply put `DQ` in the row for that entry.
 
 ### Example File
-Below, you can see a screenshot of the spreadsheet I used to generate scoreboards using the Eurovision 1988 results. You can download this spreadsheet [here](https://github.com/iune/melbourne/blob/pyqt/resources/1988.xlsx).
+Below, you can see a screenshot of the spreadsheet I used to generate scoreboards using the Eurovision 1988 results. You can download this spreadsheet [here](https://github.com/Iune/melbourne/raw/pyqt/resources/1988.xlsx).
 
 ![Screenshot of an example Excel spreadsheet](https://github.com/iune/melbourne/blob/pyqt/resources/sample_spreadsheet.png)
