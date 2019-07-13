@@ -20,4 +20,4 @@ The first row in the file is known as the *header row*, and contains the column 
   - When filling out the voter columns, if you wish to disqualify an entry (ex: if a voter failed to vote), simply put `DQ` in the row for that entry.
 
 ### Example File
-Below, you can see part of the spreadsheet I used to set up a CSV file using the Eurovision 1988 results:
+Below, you can see a screenshot of the spreadsheet I used to generate scoreboards using the Eurovision 1988 results. You can download this file here.
