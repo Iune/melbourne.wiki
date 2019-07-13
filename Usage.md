@@ -23,3 +23,15 @@ The first row in the file is known as the *header row*, and contains the column 
 Below, you can see a screenshot of the spreadsheet I used to generate scoreboards using the Eurovision 1988 results. You can download this spreadsheet [here](https://github.com/Iune/melbourne/raw/pyqt/resources/1988.xlsx).
 
 ![Screenshot of an example Excel spreadsheet](https://github.com/iune/melbourne/blob/pyqt/resources/sample_spreadsheet.png)
+
+## Running the Program
+
+* Select the input file by pressing the “Input File” button or by typing `Ctrl + O` (`⌘ + O` on macOS).
+  - If the contents of the input file are updated after it has been selected in *Melbourne*, you will need to refresh the program. To do this, you can either re-select the input file as mentioned above or type `Ctrl + R` (`⌘ + R` on macOS)
+* Select the directory to save the generated scoreboards by pressing the “Output Folder” button or by typing `Ctrl + Shift + O` (`⌘ + Shift + O` on macOS).
+* Fill out the scoreboards' title in the appropriate input file. Note that “Results” is automatically appended to the input provided here, so you do not need to include it in the title. (Ex: “Eurovision 1988” is displayed in the scoreboards as “Eurovision 1988 Results”.)
+* Set the Accent color using the “Accent Color” button. If you wish to go back to the default value, simply press the “Reset” button.
+* If you wish to display flags on the scoreboards, toggle “Display Flags”.
+* Once the input file, output folder and scoreboard title have been specified, the “Generate” button will become selectable. Press the button when you are ready to generate your scoreboards.
+  - The program will now begin to generate scoreboards. If you wish to cancel the process while it is running, press the “Cancel” button.
+  - While generation times will vary depending on your computer, but I find that generating roughly 30-40 scoreboards usually takes less than 30 seconds.
