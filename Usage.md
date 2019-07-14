@@ -22,11 +22,11 @@ The first row in the file is known as the *header row*, and contains the column 
 ### Example File
 Below, you can see a screenshot of the spreadsheet I used to generate scoreboards using the Eurovision 1988 results. You can download this spreadsheet [here](https://github.com/Iune/melbourne/raw/pyqt/resources/1988.xlsx).
 
-![Screenshot of an example Excel spreadsheet](https://github.com/iune/melbourne/blob/pyqt/resources/sample_spreadsheet.png)
+![Screenshot of an example Excel spreadsheet](https://github.com/iune/melbourne/blob/master/resources/sample_spreadsheet.png)
 
 ## Running the Program
 
-![Screenshot of Melbourne](https://github.com/iune/melbourne/blob/pyqt/resources/screenshot.png)
+![Screenshot of Melbourne](https://github.com/iune/melbourne/blob/master/resources/screenshot.png)
 
 * Select the input file by pressing the “Input File” button or by typing `Ctrl + O` (`⌘ + O` on macOS).
   - If the contents of the input file are updated after it has been selected in *Melbourne*, you will need to refresh the program. To do this, you can either re-select the input file as mentioned above or type `Ctrl + R` (`⌘ + R` on macOS)
