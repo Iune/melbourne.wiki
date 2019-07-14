@@ -40,7 +40,7 @@ By default, there are three set of flags: `ISC`, `World` and `Rect`. To use flag
   - `World` is a set of square flags available for real-world countries. Each country's flag is saved with its two letter ISO code in lowercase.
   - `Rect` is a set of rectangular flags available for real-world countries. Similar to `World`, each country's flag is saved with its two letter ISO code in lowercase.
   - For both `World` and `Rect`, the flag for Serbia & Montenegro is available at `rsme.png` — the country's ISO code was “yu” which would otherwise conflict with Yugoslavia.
-  - To see which flags are available to use as well as how to add custom flags, see Customization.
+  - To see which flags are available to use as well as how to add custom flags, see [Customization](https://github.com/Iune/melbourne/wiki/Customization).
 * Once the input file, output folder and scoreboard title have been specified, the “Generate” button will become selectable. Press the button when you are ready to generate your scoreboards.
   - The program will now begin to generate scoreboards. If you wish to cancel the process while it is running, press the “Cancel” button.
   - While generation times will vary depending on your computer, but I find that generating roughly 30-40 scoreboards usually takes less than 30 seconds.
