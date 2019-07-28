@@ -8,7 +8,7 @@ To view the list of available flags to use in *Melbourne*, we can access the `fl
 * On macOS, accessing the `flags/` resource folder is a bit more involved but still easy process. 
   - First, navigate to the `Applications/` folder where *Melbourne* is installed, right-click on the application and select “Show Package Contents”. Now, we can navigate to `Contents/Resources/flags` to view the set of available flags.
 
-By default, there are three set of flags: “ISC”, “World”, and “Rect”. To use flags from each of these folders, simply use the format `<folder>/<flag filename>` in the Excel spreadsheet (ex: `ISC/Kaledonii.png` or `World/ee.png`).
+By default, there are three folders of flags: “ISC”, “World”, and “Rect”. To use flags from each of these folders, simply use the format `<folder>/<flag filename>` in the Excel spreadsheet (ex: `ISC/Kaledonii.png` or `World/ee.png`).
 
 * **ISC** is the set of flags available for countries in the Internatia Song Contest on escforum.net.
 * **World** is a set of square flags available for real-world countries. Each country's flag is saved with its two letter ISO code in lowercase.
