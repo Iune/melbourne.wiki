@@ -2,22 +2,33 @@
 
 ## Input File Format
 
-*Melbourne* processes Excel spreadsheets that are structured in a specific format, which we will discuss below.
+Melbourne processes Excel spreadsheets that are structured in a specific format, which we will discuss below. 
 
-The first row in the file is known as the *header row*, and contains the column labels for each column in the file. This row is required in the input file format for *Melbourne*.
+The first row in the file is known as the *header row*, and contains the column labels for each column in the file. This row is required in the input file format for Melbourne. In addition, the following columns are required, and must be present in the input file for it to be properly loaded by the program:
 
-**Note**: All of the following six columns are required.
+1. **Entry Draw/Placing:** The first column can be used to show the draw or placing of the entries. This column can be thought of as a "helper" column, as the program does not actually read the values in this column — I often fill out this column in order to make it easier to see the entry rankings.
+2. **Entry User/Country:** The second column is used to put information about who the entry comes from. Usually, this is the user who sent the entry, or the country who sent the entry if you are generating scoreboards for a contest with countries instead of users.
+3. **Flag Details:** The third column is used to put information about the flag to use for the entry. If you don’t want to use flags in the scoreboards, you can leave this column blank. See below for more details on flags.
+4. **Entry Artist:** The fourth column is used to put information about the entry's artist.
+5. **Entry Song:** The fifth column is used to put information about the entry's song title.
+6. **Entry Points:** The sixth column is used as another helper column which is not actually read by Melbourne. This column is used to store the total number of points the entry received, and like the first column can be left blank.
+7. **Votes:** After the six required columns come the various voter columns. Put the name of the voter in the first row (the header row), and the points the voter gave to each of the entries in the appropriate row for the entry.
+    - When filling out the voter columns, if you wish to disqualify an entry, simply put `DQ` in the row for that entry. The entry will then be sorted after all non-disqualified entries in scoreboard for that voter, as well as any remaining scoreboards.
 
-* The first column is used to show the draw/placing of the entries. While you do not need to actually fill out this column (i.e. you can leave the values blank) since Melbourne doesn’t actually read the data in this column, I often include it to make it easier to see the entry rankings.
-* The second column is used to put information about who the entry comes from. Usually, this is the user who sent the entry, or the country who sent the entry (if you are generating scoreboards for a contest with countries instead of users).
-* The third column is used to put information about the flag you wish to use for the entry. If you don’t want to use flags for the scoreboards, you can leave this column blank, but it still must be present.
-  * To use flags of countries of the world, you want to put the string: `World/XX.png` where `XX` is replaced with the country’s two letter ISO code in lowercase. For example, `World/ee.png` for Estonia.
-    - To see the list of available flags, as well as how to add custom flags for use in the scoreboards, see Customization.
-* The fourth column is used to put information about the entry artist.
-* The fifth column is used to put information about the entry song title.
-* The sixth column is used as another “helper” column which is not actually read by Melbourne. This column is used to store the total number of points the entry received, and like the first column can be left blank.
-* After the six required columns come the various voter columns. Here, we put the name of the voter in the first row (the header row), and the points the voter gave to each of the entries in the appropriate row for the entry.
-  - When filling out the voter columns, if you wish to disqualify an entry (ex: if a voter failed to vote), simply put `DQ` in the row for that entry.
+
+**Note:** While the helper columns mentioned above do not necessarily need to be filled out, they *must* still be present in the input file for it to be properly loaded by the program.
+
+
+### Flags
+
+By default, there are three set of flags: "ISC", "World", and "Rect". To use flags from each of these folders, simply use the format `<flag set>/<flag filename>` in the Excel spreadsheet (ex: `ISC/Kaledonii.png` or `World/ee.png`).
+
+* **ISC** is the set of flags available for countries in the Internatia Song Contest on escforum.net.
+* **World** is a set of square flags available for real-world countries. Each country's flag is saved with its two letter ISO code in lowercase.
+* **Rect** is a set of rectangular flags available for real-world countries. Similar to "World", each country's flag is saved with its two letter ISO code in lowercase.
+* For both "World" and "Rect", the flag for Serbia & Montenegro is available at `rsme.png` — the country's ISO code was "yu" which would otherwise result in a naming conflict with the flag of Yugoslavia.
+
+To see the list of available flags, as well as how to add custom flags for use in the scoreboards, see [Customization](/docs/customization).
 
 ### Example File
 Below, you can see a screenshot of the spreadsheet I used to generate scoreboards using the Eurovision 1988 results. You can download this spreadsheet [here](https://github.com/Iune/melbourne/raw/master/resources/1988.xlsx).
