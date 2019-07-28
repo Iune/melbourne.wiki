@@ -21,12 +21,12 @@ The first row in the file is known as the *header row*, and contains the column 
 
 ### Flags
 
-By default, there are three set of flags: "ISC", "World", and "Rect". To use flags from each of these folders, simply use the format `<flag set>/<flag filename>` in the Excel spreadsheet (ex: `ISC/Kaledonii.png` or `World/ee.png`).
+By default, there are three set of flags: “ISC”, “World”, and “Rect”. To use flags from each of these folders, simply use the format `<flag set>/<flag filename>` in the Excel spreadsheet (ex: `ISC/Kaledonii.png` or `World/ee.png`).
 
 * **ISC** is the set of flags available for countries in the Internatia Song Contest on escforum.net.
 * **World** is a set of square flags available for real-world countries. Each country's flag is saved with its two letter ISO code in lowercase.
-* **Rect** is a set of rectangular flags available for real-world countries. Similar to "World", each country's flag is saved with its two letter ISO code in lowercase.
-* For both "World" and "Rect", the flag for Serbia & Montenegro is available at `rsme.png` — the country's ISO code was "yu" which would otherwise result in a naming conflict with the flag of Yugoslavia.
+* **Rect** is a set of rectangular flags available for real-world countries. Similar to “World”, each country's flag is saved with its two letter ISO code in lowercase.
+* For both “World” and “Rect”, the flag for Serbia & Montenegro is available at `rsme.png` — the country's ISO code was “yu” which would otherwise result in a naming conflict with the flag of Yugoslavia.
 
 To see the list of available flags, as well as how to add custom flags for use in the scoreboards, see [Customization](https://github.com/Iune/melbourne/wiki/Customization).
 
@@ -38,6 +38,9 @@ Below, you can see a screenshot of the spreadsheet I used to generate scoreboard
 ## Running the Program
 
 ![Screenshot of Melbourne](https://github.com/iune/melbourne/blob/master/resources/screenshot.png)
+
+1. Select the input file by pressing the “Input File” button or by typing `Ctrl + O` (`⌘ + O` on macOS).
+  - **Note:** If the contents of the input file are updated after it has been selected in *Melbourne*, you will need to refresh the program. To do this, you can either re-select the input file as mentioned above or type `Ctrl + R` (`⌘ + R` on macOS).
 
 * Select the input file by pressing the “Input File” button or by typing `Ctrl + O` (`⌘ + O` on macOS).
   - If the contents of the input file are updated after it has been selected in *Melbourne*, you will need to refresh the program. To do this, you can either re-select the input file as mentioned above or type `Ctrl + R` (`⌘ + R` on macOS)
