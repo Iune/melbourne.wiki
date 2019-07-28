@@ -28,7 +28,7 @@ By default, there are three set of flags: "ISC", "World", and "Rect". To use fla
 * **Rect** is a set of rectangular flags available for real-world countries. Similar to "World", each country's flag is saved with its two letter ISO code in lowercase.
 * For both "World" and "Rect", the flag for Serbia & Montenegro is available at `rsme.png` — the country's ISO code was "yu" which would otherwise result in a naming conflict with the flag of Yugoslavia.
 
-To see the list of available flags, as well as how to add custom flags for use in the scoreboards, see [Customization](/docs/customization).
+To see the list of available flags, as well as how to add custom flags for use in the scoreboards, see [Customization](https://github.com/Iune/melbourne/wiki/Customization).
 
 ### Example File
 Below, you can see a screenshot of the spreadsheet I used to generate scoreboards using the Eurovision 1988 results. You can download this spreadsheet [here](https://github.com/Iune/melbourne/raw/master/resources/1988.xlsx).
