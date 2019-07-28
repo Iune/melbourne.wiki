@@ -16,8 +16,9 @@ The first row in the file is known as the *header row*, and contains the column 
     - When filling out the voter columns, if you wish to disqualify an entry, simply put `DQ` in the row for that entry. The entry will then be sorted after all non-disqualified entries in scoreboard for that voter, as well as any remaining scoreboards.
 
 
-**Note:** While the helper columns mentioned above do not necessarily need to be filled out, they *must* still be present in the input file for it to be properly loaded by the program.
-
+**Notes:** 
+* While the helper columns mentioned above do not necessarily need to be filled out, they *must* still be present in the input file for it to be properly loaded by the program.
+* Make sure that there is no extraneous text in any cells in any row after the last entry's row. If there is, there is a possibility that this may be misinterpreted by the program as an additional “entry”, which may result in errors or strange output in the scoreboard.
 
 ### Flags
 
