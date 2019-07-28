@@ -40,21 +40,12 @@ Below, you can see a screenshot of the spreadsheet I used to generate scoreboard
 ![Screenshot of Melbourne](https://github.com/iune/melbourne/blob/master/resources/screenshot.png)
 
 1. Select the input file by pressing the “Input File” button or by typing `Ctrl + O` (`⌘ + O` on macOS).
-  - **Note:** If the contents of the input file are updated after it has been selected in *Melbourne*, you will need to refresh the program. To do this, you can either re-select the input file as mentioned above or type `Ctrl + R` (`⌘ + R` on macOS).
-
-* Select the input file by pressing the “Input File” button or by typing `Ctrl + O` (`⌘ + O` on macOS).
-  - If the contents of the input file are updated after it has been selected in *Melbourne*, you will need to refresh the program. To do this, you can either re-select the input file as mentioned above or type `Ctrl + R` (`⌘ + R` on macOS)
-* Select the directory to save the generated scoreboards by pressing the “Output Folder” button or by typing `Ctrl + Shift + O` (`⌘ + Shift + O` on macOS).
-* Fill out the scoreboards' title in the appropriate input file. Note that “Results” is automatically appended to the input provided here, so you do not need to include it in the title. (Ex: “Eurovision 1988” is displayed in the scoreboards as “Eurovision 1988 Results”.)
-* Set the Accent color using the “Accent Color” button. If you wish to go back to the default value, simply press the “Reset” button.
-* If you wish to display flags on the scoreboards, toggle “Display Flags”.
-  - The program will first check to make sure that all of the flags specified in the input file are present in the `flags/` resource folder. If there are missing flags, they will be displayed in a pop-up message — these missing flags will need to be addressed if you wish to generate scoreboards with flags (non-flag scoreboards can still be generated in the mean time).
-By default, there are three set of flags: `ISC`, `World` and `Rect`. To use flags from each of these folders, simply use the format `<folder name>/<flag filename>` in the Excel spreadsheet (ex: `ISC/Kaledonii.png`, `World/ee.png`).
-  - `ISC` is the set of flags available for countries in the Internatia and Outernatia Song Contests on escforum.net.
-  - `World` is a set of square flags available for real-world countries. Each country's flag is saved with its two letter ISO code in lowercase.
-  - `Rect` is a set of rectangular flags available for real-world countries. Similar to `World`, each country's flag is saved with its two letter ISO code in lowercase.
-  - For both `World` and `Rect`, the flag for Serbia & Montenegro is available at `rsme.png` — the country's ISO code was “yu” which would otherwise conflict with Yugoslavia.
-  - To see which flags are available to use as well as how to add custom flags, see [Customization](https://github.com/Iune/melbourne/wiki/Customization).
-* Once the input file, output folder and scoreboard title have been specified, the “Generate” button will become selectable. Press the button when you are ready to generate your scoreboards.
+    - If the contents of the input file are updated after it has been selected in *Melbourne*, you will need to refresh the program. To do this, you can either re-select the input file as mentioned above or type `Ctrl + R` (`⌘ + R` on macOS).
+2. Select the directory to save the generated scoreboards by pressing the “Output Folder” button or by typing `Ctrl + Shift + O` (`⌘ + Shift + O` on macOS).
+3. Fill out the scoreboards' title in the appropriate input file. “Results” is automatically appended to the input provided here, so it does not need to be included. (ex: “Eurovision 1988” is displayed in the scoreboards as “Eurovision 1988 Results”)
+4. Set the main and accent colors using the “Main Color” and “Accent Color” buttons respectively. If you wish to go back to the default value, simply press the corresponding “Reset” button.
+5. If you wish to display flags on the scoreboards, toggle “Display Flags”.
+    - The program will first check to make sure that all of the flags specified in the input file are present in the `flags/` resource folder. If there are missing flags, they will be displayed in a pop-up message — these missing flags will need to be addressed if you wish to generate scoreboards with flags (scoreboards without flags can still be generated in the mean time).
+6. Once the input file, output folder and scoreboard title have been specified, the “Generate” button will become selectable. Press the button when you are ready to generate your scoreboards.
   - The program will now begin to generate scoreboards. If you wish to cancel the process while it is running, press the “Cancel” button.
-  - While generation times will vary depending on your computer, but I find that generating roughly 30-40 scoreboards usually takes less than 30 seconds.
+  - While generation times will vary depending on your computer, I find that generating roughly 30-40 scoreboards usually takes less than 30 seconds.
