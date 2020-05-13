@@ -13,7 +13,9 @@ By default, there are three folders of flags: “ISC”, “World”, and “Rec
 * **ISC** is the set of flags available for countries in the Internatia Song Contest on escforum.net.
 * **World** is a set of square flags available for real-world countries. Each country's flag is saved with its two letter ISO code in lowercase.
 * **Rect** is a set of rectangular flags available for real-world countries. Similar to “World”, each country's flag is saved with its two letter ISO code in lowercase.
-* For both “World” and “Rect”, the flag for Serbia & Montenegro is available at `rsme.png` — the country's ISO code was “yu” which would otherwise result in a naming conflict with the flag of Yugoslavia.
+* Notes:
+  - For both “World” and “Rect”, the flag for Serbia & Montenegro is available at `serbiamontenegro.png` — the country's ISO code was “yu” which would otherwise result in a naming conflict with the flag of Yugoslavia.
+  - The flag of Kosovo is available at `xk.png`, following convention set by several international organizations such as the European Commission. Kosovo does not yet have an official ISO code as set by the International Organization for Standardization.
 
 ## Adding Custom Flags
 
