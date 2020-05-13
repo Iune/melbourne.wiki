@@ -27,7 +27,9 @@ By default, there are three set of flags: “ISC”, “World”, and “Rect”
 * **ISC** is the set of flags available for countries in the Internatia Song Contest on escforum.net.
 * **World** is a set of square flags available for real-world countries. Each country's flag is saved with its two letter ISO code in lowercase.
 * **Rect** is a set of rectangular flags available for real-world countries. Similar to “World”, each country's flag is saved with its two letter ISO code in lowercase.
-* For both “World” and “Rect”, the flag for Serbia & Montenegro is available at `rsme.png` — the country's ISO code was “yu” which would otherwise result in a naming conflict with the flag of Yugoslavia.
+* Notes:
+  - For both “World” and “Rect”, the flag for Serbia & Montenegro is available at `serbiamontenegro.png` — the country's ISO code was “yu” which would otherwise result in a naming conflict with the flag of Yugoslavia.
+  - The flag of Kosovo is available at `xk.png`, following convention set by several international organizations such as the European Commission. Kosovo does not yet have an official ISO code as set by the International Organization for Standardization.
 
 To see the list of available flags, as well as how to add custom flags for use in the scoreboards, see [Customization](https://github.com/Iune/melbourne/wiki/Customization).
 
@@ -41,13 +43,13 @@ Below, you can see a screenshot of the spreadsheet I used to generate scoreboard
 ![Screenshot of Melbourne](https://github.com/iune/melbourne/blob/master/resources/screenshot.png)
 
 1. Select the input file by pressing the “Input File” button or by typing `Ctrl + O` (`⌘ + O` on macOS).
-    - If the contents of the input file are updated after it has been selected in *Melbourne*, you will need to refresh the program. To do this, you can either re-select the input file as mentioned above or type `Ctrl + R` (`⌘ + R` on macOS).
+    - If the contents of the input file are updated after it has been selected in *Melbourne*, you will need to refresh the program. To do this, you can either press the reload button next to the “Input File” button or type `Ctrl + R` (`⌘ + R` on macOS).
 2. Select the directory to save the generated scoreboards by pressing the “Output Folder” button or by typing `Ctrl + Shift + O` (`⌘ + Shift + O` on macOS).
 3. Fill out the scoreboards' title in the appropriate input file. “Results” is automatically appended to the input provided here, so it does not need to be included. (ex: “Eurovision 1988” is displayed in the scoreboards as “Eurovision 1988 Results”)
 4. Set the main and accent colors using the “Main Color” and “Accent Color” buttons respectively. If you wish to go back to the default value, simply press the corresponding “Reset” button.
 5. If you wish to display flags on the scoreboards, toggle “Display Flags”.
-    - The program will first check to make sure that all of the flags specified in the input file are present in the `flags/` resource folder. 
-    - If there are missing flags, they will be displayed in a pop-up message — these missing flags will need to be addressed if you wish to generate scoreboards with flags (scoreboards without flags can still be generated in the mean time).
+    - The program will first check to make sure that all of the flags specified in the input file are present in the `flags/` resource folder. If there are missing flags, they will be displayed in a pop-up message — these missing flags will need to be addressed if you wish to generate scoreboards with flags (scoreboards without flags can still be generated in the mean time). If the input file was updated to address the missing flags, don't forget to reload the file.
+    - In addition, there is a toggle to “Display Borders Around Flags”. Disabling this can be helpful when using non-square or non-rectangular custom flags (ex: circular flags), as the program would otherwise draw borders around the rectangular images as loaded from file.
 6. Once the input file, output folder and scoreboard title have been specified, the “Generate” button will become selectable. Press the button when you are ready to generate your scoreboards.
     - The program will now begin to generate scoreboards. If you wish to cancel the process while it is running, press the “Cancel” button.
     - While generation times will vary depending on your computer, I find that generating roughly 30-40 scoreboards usually takes less than 30 seconds.
